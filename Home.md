@@ -2,7 +2,7 @@
 ActionScript 3.0 Classes library for WB Campaigns using [DoubleClick API](https://www.google.com/doubleclick/studio/docs/sdk/flash/as3/en/).
 
 An event driven and a very simple OOP design that can be used as a template.
-This template will handle the unique flow of WB creatives and you can even listen to each every important events which will result a flexible style and a more readable code.
+This template will handle the unique flow of WB creatives and you can even listen to each important events which will result a flexible style and a more readable code.
 
 ##Status
 Development - In Progress
